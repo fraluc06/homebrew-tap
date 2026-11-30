@@ -1,8 +1,8 @@
 class FilenCli < Formula
   desc "Command-line interface for Filen encrypted cloud storage"
   homepage "https://github.com/FilenCloudDienste/filen-rs/tree/main/filen-cli"
-  url "https://github.com/FilenCloudDienste/filen-rs/archive/refs/tags/filen-cli@v0.3.0.tar.gz"
-  sha256 "602431c3998ea6830a420fd84e384c1c97f56d49d0502cbbfc50cf8f23099c6f"
+  url "https://github.com/FilenCloudDienste/filen-rs/archive/refs/tags/filen-cli@v0.3.1.tar.gz"
+  sha256 "745d8431cbe1c95d27c3bbdf247bdfb7f0962fedab9f5b95b7f9b95aa3b33209"
   license "AGPL-3.0"
   head "https://github.com/FilenCloudDienste/filen-rs.git", branch: "main"
 
