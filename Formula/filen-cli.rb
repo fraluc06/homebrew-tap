@@ -13,9 +13,9 @@ class FilenCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/fraluc06/homebrew-tap/releases/download/filen-cli-0.3.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "c532cc9d652482199ea5b260918a560db9ae3815436491d7f745d612aee19c3b"
-    sha256 cellar: :any,                 x86_64_linux: "263ce12e935f12150785f45d2ad25ac23c5d3e7afa1b000800ebd3e1411cd686"
+    root_url "https://github.com/fraluc06/homebrew-tap/releases/download/filen-cli-0.3.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "3e6bb724062f0138935972259976614cbc8ed36de678dd71dd70d797effdc10a"
+    sha256 cellar: :any,                 x86_64_linux: "e72304f034c6e251d7aa81fd592220c480d118319a4221285e0a15ba4011b446"
   end
 
   # cmake is required by heif-decoder/build.rs to compile libde265 and libheif
